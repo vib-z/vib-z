@@ -1,8 +1,8 @@
-Hi, I'm Vaibhav Rana, a head of product with over a decade of experience. I build with AI agents.
+Hi, I'm Vaibhav Rana, a head of product with over a decade of experience.
 
 I'm working toward agents that run an always-on company by themselves, on any machine, acting on live feedback from the real world. Each project below is one piece of that.
 
-Right now I run about twenty AI assistants across my work and life. Each one owns a job and waits for my yes before anything ships.
+I build with teams of bots that each own a job and wait for my yes before anything ships. Right now I run about twenty AI assistants across my work and life.
 
 ## Projects
 
